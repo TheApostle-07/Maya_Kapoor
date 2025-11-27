@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Maya Kapoor icon">
+  <defs>
+    <linearGradient id="bg" x1="6" y1="58" x2="58" y2="6" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9A8D4"/>
+      <stop offset=".55" stop-color="#EC4899"/>
+      <stop offset="1" stop-color="#DB2777"/>
+    </linearGradient>
+    <linearGradient id="lip" x1="20" y1="44" x2="44" y2="20" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#fde2f3" stop-opacity=".8"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#bg)"/>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#fff" fill-opacity=".08"/>
+
+  <!-- Lipstick shape -->
+  <path d="M35 14c2 0 4 1.6 4 3.6v6.2l-8.2 8.2a3 3 0 0 1-4.2 0L17 22.4c-1.8-1.8-.6-4.8 2-5l14-1.4z" fill="url(#lip)" stroke="#fff" stroke-opacity=".65" stroke-width="1.2"/>
+  <rect x="26" y="32" width="12" height="14" rx="3" fill="#2d0a1c" fill-opacity=".14" stroke="#fff" stroke-opacity=".55" stroke-width="1.1"/>
+  <path d="M24 46h16c1.1 0 2 .9 2 2v3c0 1.1-.9 2-2 2H24c-1.1 0-2-.9-2-2v-3c0-1.1.9-2 2-2z" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-opacity=".4" stroke-width="1"/>
+
+  <!-- Sparkle accent -->
+  <path d="M50 18v5m-2.5-2.5h5" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-opacity=".9"/>
+</svg>
